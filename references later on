@@ -1,0 +1,6 @@
+https://www.youtube.com/watch?v=uDZHSWfNVao 05/11/2025 except for listen
+^for nginx
+^for dockerfile for:
+RUN dotnet restore
+COPY . ./
+RUN dotnet public -c Release -o out
